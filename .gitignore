@@ -1,0 +1,13 @@
+# build artifacts
+Cafezinho
+Cafezinho.app/
+
+# macOS
+.DS_Store
+
+# Claude / AI assistant files
+CLAUDE.md
+AGENTS.md
+.claude/
+memory/
+MEMORY.md
